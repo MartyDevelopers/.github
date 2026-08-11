@@ -7,7 +7,7 @@ The project is aimed to give you the best possible experience in creating your m
 
 ## Our projects
 
-We have a few projects(tecnically one)
+We have a few projects(technically one)
 
 - [Marty](https://github.com/MartyDevelopers/Marty): a mod version of Marty
 - [Marty web](https://github.com/MartyDevelopers/Marty-web): a web version of Marty
