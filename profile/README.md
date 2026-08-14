@@ -1,13 +1,14 @@
 # Marty
+Marty - Marty ain't mapart... Yet. 
 
-Marty - Marty ain't mapart ... Yet. 
-
-Marty is a advanced tool for creating and editing maparts. \
-The project is aimed to give you the best possible experience in creating your masterpieces.
+Marty is an advanced tool for creating and editing maparts.\
+The goal of the project is to provide you with the best possible opportunities to create your masterpieces.
 
 ## Our projects
+We have several projects (technically one)
 
-We have a few projects(technically one)
+- [Marty](https://github.com/MartyDevelopers/Marty): mod version of Marty
+- [Marty-web](https://github.com/MartyDevelopers/Marty-web): web version of Marty
 
-- [Marty](https://github.com/MartyDevelopers/Marty): a mod version of Marty
-- [Marty web](https://github.com/MartyDevelopers/Marty-web): a web version of Marty
+> [!IMPORTANT]
+> Do not submit [Marty](https://github.com/MartyDevelopers/Marty)-related issues to [Marty-web](https://github.com/MartyDevelopers/Marty-web) and vice versa. They are both maintained by different people.
